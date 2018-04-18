@@ -1,4 +1,4 @@
-**Enemie's**
+**Enemies**
 * Dragon
 
 **NPC's**
