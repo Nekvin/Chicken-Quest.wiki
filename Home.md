@@ -4,5 +4,5 @@ Chicken Quest is a Text-Adventure-Game made by a small Team of Programmers. It i
 
 * **Genre:** Text Adventure
 * **Platform:** PC
-* **Developers:** Nekvin & TheCodeWizard27
+* **Developers:** Nekvin
 * **Story:** Nekvin
